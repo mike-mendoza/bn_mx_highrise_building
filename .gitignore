@@ -1,0 +1,22 @@
+
+.venv/
+venv/
+__pycache__/
+.idea/
+.vscode/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.xlsx
+*.mat
+*.h5
+*.pickle
+*.pkl
+.DS_Store
+*.pptx
+
+
+/main.py
+/simulation_tools/Analysis cases/
+/simulation_tools/case_results/
