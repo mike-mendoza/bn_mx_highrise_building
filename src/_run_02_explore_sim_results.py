@@ -1,5 +1,8 @@
 ##
-# This script explore the Delftblue results form run_01_prepare_sim_data.py. It performs correlation analysis and distribution fitting for the building response data.
+# This script explore the Delftblue results form _run_01_prepare_sim_data.py. It performs correlation analysis and distribution fitting for the building response data.
+#NOTE: This script is not working any more since the raw data has been deleted
+#NOTE: THE DATA IS ALREADY PREPARED AND STORED IN THE bn_data FOLDER. THIS SCRIPT IS NOT NEEDED ANY MORE.
+
 import pandas as pd
 import pathlib
 import pyvinecopulib as pv
@@ -8,9 +11,6 @@ import matplotlib.pyplot as plt
 
 from itertools import combinations
 from scipy.stats import genextreme, gumbel_r, genpareto
-
-
-
 
 from utils.paths import ROOTDIR, SIMULATION_RESULTS_DIR,ANALYSIS_DIR
 from helpers.explore_data_helper import (list_case_indices, get_data, get_all_correlations,
@@ -27,7 +27,7 @@ cases_list = [(i, str(pathlib.Path(path).relative_to(ANALYSIS_DIR)))
 
 
 case_number = 1
-which_results = 'drift_concomitant'
+which_results = 'wind_concomitant'
 case_name = cases_list[case_number][1]
 print(f"Exploring case number {case_number}: {case_name}")
 

@@ -18,7 +18,7 @@ BNDATA_PATH  = ROOTDIR / 'bn_data'
 
 ##
 case_number = 30
-which_variable = 'drift'
+which_variable = 'wind'
 data = pd.read_csv(BNDATA_PATH / f"case_{case_number}"/ f"data_case_{case_number}_{which_variable}_concomitant.csv")
 nflors = N_FLOORS
 

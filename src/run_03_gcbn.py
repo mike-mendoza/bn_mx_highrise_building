@@ -11,11 +11,11 @@ sys.path.insert(0, str(ROOTDIR/ "tools"))
 
 from helpers.gcbn_helper import ecdf, construct_bn_structure
 
-from py_banshee.rankcorr import bn_rankcorr
-from py_banshee.bn_plot import bn_visualize
-from py_banshee.d_cal import gaussian_distance
-from py_banshee.prediction import inference, conditional_margins_hist
-from py_banshee.sample_bn import generate_samples
+from tools.py_banshee.rankcorr import bn_rankcorr
+from tools.py_banshee.bn_plot import bn_visualize
+from tools.py_banshee.d_cal import gaussian_distance
+from tools.py_banshee.prediction import inference, conditional_margins_hist
+from tools.py_banshee.sample_bn import generate_samples
 
 from utils.constants import  N_FLOORS, ACCEL_MAX_NTC_CDMX, DRIFT_MAX_NTC_CDMX
 
@@ -27,7 +27,7 @@ case_number = 30
 row = cases_info.loc[cases_info["case_number"] == case_number].iloc[0]
 case_name = " - ".join(row.drop("case_number").astype(str))
 
-which_variable = 'disp' #chose: 'drift', 'acc', 'disp', 'wind'
+which_variable = 'wind' #chose: 'drift', 'acc', 'disp', 'wind'
 data = pd.read_csv(BNDATA_PATH / f"case_{case_number}"/ f"data_case_{case_number}_{which_variable}_concomitant.csv")
 nflors = N_FLOORS
 

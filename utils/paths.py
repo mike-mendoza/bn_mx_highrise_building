@@ -2,6 +2,7 @@ import pathlib
 
 ROOTDIR = pathlib.Path(__file__).resolve().parent.parent
 DATA_DIR = ROOTDIR / "bn_data"
+print(ROOTDIR)
 
 # Matlab Delft blue I/O
 #ANALYSIS_DIR = ROOTDIR / "Analysis cases" # This is where the individual case matlab files are located

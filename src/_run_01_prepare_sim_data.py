@@ -1,4 +1,6 @@
 #this script retrieves the raw data simulation Delft blue results and prepares the data for Bayesian network analysis. It aggregates the results from multiple simulations, prepares the data for further analysis, and cleans up the original simulation folders.
+#NOTE: This script is not working any more since the raw data has been deleted
+#NOTE: THE DATA IS ALREADY PREPARED AND STORED IN THE bn_data FOLDER. THIS SCRIPT IS NOT NEEDED ANY MORE.
 
 from utils.paths import  SIMULATION_RESULTS_DIR
 from helpers.prepare_sim_data_helper import  aggregate_results, delete_simulation_folders, prepare_data

@@ -1,4 +1,7 @@
 # This script retrive the Delft blue results and prepare the data for Bayesian network analysis.
+#NOTE: This script is not working any more since the raw data has been deleted
+#NOTE: THE DATA IS ALREADY PREPARED AND STORED IN THE bn_data FOLDER. THIS SCRIPT IS NOT NEEDED ANY MORE.
+
 ##
 import pandas as pd
 from pathlib import Path
@@ -36,7 +39,7 @@ df_cases = pd.concat(
 
 df_cases["building_label"] = (df_cases.index  // 4) + 1
 
-df_cases.to_csv(BNDATA_PATH / "cases_list_info.csv", index=False)
+#df_cases.to_csv(BNDATA_PATH / "cases_list_info.csv", index=False)
 ##example one case
 case_number = 1
 variables_for_bn = ['h', 'w', 'a_rms', 'a', 'd','u']
